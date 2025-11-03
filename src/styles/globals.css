@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Paleta basada en tu tarjeta/logo */
+:root{
+  --mmp-teal:#0F7C7D;   /* principal */
+  --mmp-deep:#0A4B4C;   /* acento */
+  --mmp-gold:#B88A3B;   /* dorado */
+  --mmp-sand:#E8E2D8;   /* arena/offwhite */
+  --mmp-ink:#0F172A;    /* encabezados */
+}
+.brand-gradient{ background: linear-gradient(135deg,var(--mmp-teal),var(--mmp-deep)); }
+.gold-text{ color: var(--mmp-gold); }
+.gold-bg{ background: var(--mmp-gold); }
+.sand-bg{ background: var(--mmp-sand); }
+.glass{ backdrop-filter:saturate(140%) blur(8px); background-color:rgba(255,255,255,.55) }
+.ring-brand{ box-shadow:0 0 0 8px rgba(15,124,125,.12) }
+
+html{ scroll-behavior:smooth }
